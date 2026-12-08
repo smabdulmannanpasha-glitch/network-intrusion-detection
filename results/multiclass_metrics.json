@@ -1,0 +1,132 @@
+{
+  "dataset": {
+    "train": {
+      "raw_rows": 125973,
+      "clean_rows": 125973,
+      "class_counts": {
+        "Normal": 67343,
+        "DoS": 45927,
+        "Probe": 11656,
+        "R2L": 995,
+        "U2R": 52
+      }
+    },
+    "test": {
+      "raw_rows": 22544,
+      "clean_rows": 22544,
+      "class_counts": {
+        "Normal": 9711,
+        "DoS": 5741,
+        "Probe": 1106,
+        "R2L": 2199,
+        "U2R": 3787
+      }
+    }
+  },
+  "model": {
+    "algorithm": "RandomForestClassifier",
+    "class_weight": "balanced",
+    "n_estimators": 200,
+    "random_state": 42,
+    "train_seconds": 3.595
+  },
+  "metrics": {
+    "accuracy": 0.7209,
+    "precision_macro": 0.736,
+    "recall_macro": 0.596,
+    "f1_macro": 0.5049,
+    "precision_weighted": 0.7385,
+    "recall_weighted": 0.7209,
+    "f1_weighted": 0.6213
+  },
+  "per_class": {
+    "Normal": {
+      "precision": 0.645092946965555,
+      "recall": 0.9719905262073937,
+      "f1": 0.775500143778499,
+      "support": 9711
+    },
+    "DoS": {
+      "precision": 0.951043068640646,
+      "recall": 0.9846716599895489,
+      "f1": 0.9675652545999144,
+      "support": 5741
+    },
+    "Probe": {
+      "precision": 0.5814931650893796,
+      "recall": 1.0,
+      "f1": 0.7353723404255319,
+      "support": 1106
+    },
+    "R2L": {
+      "precision": 0.8867924528301887,
+      "recall": 0.021373351523419737,
+      "f1": 0.041740674955595025,
+      "support": 2199
+    },
+    "U2R": {
+      "precision": 0.6153846153846154,
+      "recall": 0.002112490097702667,
+      "f1": 0.004210526315789474,
+      "support": 3787
+    }
+  },
+  "confusion_matrix": [
+    [
+      9439,
+      67,
+      201,
+      2,
+      2
+    ],
+    [
+      5,
+      5653,
+      83,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1106,
+      0,
+      0
+    ],
+    [
+      2148,
+      0,
+      1,
+      47,
+      3
+    ],
+    [
+      3040,
+      224,
+      511,
+      4,
+      8
+    ]
+  ],
+  "labels": [
+    "Normal",
+    "DoS",
+    "Probe",
+    "R2L",
+    "U2R"
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n      Normal     0.6451    0.9720    0.7755      9711\n         DoS     0.9510    0.9847    0.9676      5741\n       Probe     0.5815    1.0000    0.7354      1106\n         R2L     0.8868    0.0214    0.0417      2199\n         U2R     0.6154    0.0021    0.0042      3787\n\n    accuracy                         0.7209     22544\n   macro avg     0.7360    0.5960    0.5049     22544\nweighted avg     0.7385    0.7209    0.6213     22544\n",
+  "test21": {
+    "raw_rows": 11850,
+    "clean_rows": 11850,
+    "class_counts": {
+      "Normal": 2152,
+      "DoS": 2625,
+      "Probe": 1097,
+      "R2L": 2199,
+      "U2R": 3777
+    },
+    "accuracy": 0.4736,
+    "f1_macro": 0.4279
+  }
+}

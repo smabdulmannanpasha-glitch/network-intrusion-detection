@@ -1,0 +1,3 @@
+model,accuracy,precision_attack,recall_attack,f1_attack,precision_weighted,recall_weighted,f1_weighted,tn_benign,fp_benign_as_attack,fn_attack_as_benign,tp_attack,train_seconds
+Decision Tree,0.8153,0.9599,0.7051,0.813,0.8529,0.8153,0.815,9333,378,3785,9048,3.776
+Random Forest,0.7795,0.9689,0.6331,0.7658,0.839,0.7795,0.777,9450,261,4709,8124,2.369

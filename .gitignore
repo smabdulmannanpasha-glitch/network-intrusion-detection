@@ -1,0 +1,25 @@
+# Python / virtual environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyc
+*.so
+
+# VS Code
+.vscode/
+
+# Kilo / MCP config (leave out of repo)
+.mcp.json
+
+# Notebooks (exploratory only)
+notebooks/
+
+# Large dataset files (keep only KDDTest+.txt for cloud deployment)
+dataset/nslkdd/KDDTrain*
+dataset/nslkdd/*.arff
+
+# OS
+.DS_Store
+Thumbs.db

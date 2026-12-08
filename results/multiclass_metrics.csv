@@ -1,0 +1,9 @@
+class,precision,recall,f1,support,intrusion,mitigation,control
+Normal,0.6451,0.972,0.7755,9711,False,No action required — benign traffic.,Monitor
+DoS,0.951,0.9847,0.9676,5741,True,Rate-limit the source IP and drop flood/SYN packets at the firewall or IDS inline policy.,Rate-limit / drop flood packets
+Probe,0.5815,1.0,0.7354,1106,True,Block the scanning source IP on the firewall; close unused ports and enable port-scan detection alerts.,Block source IP on firewall
+R2L,0.8868,0.0214,0.0417,2199,True,"Disable/rotate compromised credentials, enforce MFA, and apply account lockout after repeated failed logins.",Rotate credentials + enforce MFA
+U2R,0.6154,0.0021,0.0042,3787,True,"Isolate the affected host, revoke privileged/sudo access, and patch the exploited vulnerability immediately.",Isolate host + revoke privileges
+MACRO_AVG,0.736,0.596,0.5049,,,,
+WEIGHTED_AVG,0.7385,0.7209,0.6213,,,,
+ACCURACY,0.7209,,,,,,

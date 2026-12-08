@@ -1,0 +1,64 @@
+{
+  "dataset": {
+    "train": {
+      "raw_rows": 125973,
+      "clean_rows": 125973,
+      "benign": 67343,
+      "attack": 58630
+    },
+    "test": {
+      "raw_rows": 22544,
+      "clean_rows": 22544,
+      "benign": 9711,
+      "attack": 12833
+    }
+  },
+  "models": [
+    {
+      "slug": "decision_tree",
+      "name": "Decision Tree",
+      "accuracy": 0.8153388928317956,
+      "precision_attack": 0.9598981540420115,
+      "recall_attack": 0.7050572742149147,
+      "f1_attack": 0.8129745271575542,
+      "precision_weighted": 0.8528837474546959,
+      "recall_weighted": 0.8153388928317956,
+      "f1_weighted": 0.814986034894429,
+      "confusion_matrix": [
+        [
+          9333,
+          378
+        ],
+        [
+          3785,
+          9048
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n      BENIGN     0.7115    0.9611    0.8176      9711\n      ATTACK     0.9599    0.7051    0.8130     12833\n\n    accuracy                         0.8153     22544\n   macro avg     0.8357    0.8331    0.8153     22544\nweighted avg     0.8529    0.8153    0.8150     22544\n",
+      "train_seconds": 3.776
+    },
+    {
+      "slug": "random_forest",
+      "name": "Random Forest",
+      "accuracy": 0.779542228530873,
+      "precision_attack": 0.9688729874776386,
+      "recall_attack": 0.6330554040364684,
+      "f1_attack": 0.765764916580262,
+      "precision_weighted": 0.8390198198717314,
+      "recall_weighted": 0.779542228530873,
+      "f1_weighted": 0.7769749271669718,
+      "confusion_matrix": [
+        [
+          9450,
+          261
+        ],
+        [
+          4709,
+          8124
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n      BENIGN     0.6674    0.9731    0.7918      9711\n      ATTACK     0.9689    0.6331    0.7658     12833\n\n    accuracy                         0.7795     22544\n   macro avg     0.8181    0.8031    0.7788     22544\nweighted avg     0.8390    0.7795    0.7770     22544\n",
+      "train_seconds": 2.369
+    }
+  ]
+}
